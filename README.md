@@ -1,3 +1,7 @@
+# Criação de Skills — Refatoração Arquitetural Automatizada
+
+Baseada no desafio do repositório: https://github.com/devfullcycle/mba-ia-refactor-projects-skill
+
 ## Análise manual
 
 ### code-smells-project
